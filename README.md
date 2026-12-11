@@ -4,14 +4,19 @@
 ![build badge](https://github.com/SICKAG/sick_safevisionary_base/actions/workflows/industrial_ci_iron_action.yml/badge.svg)
 ![build badge](https://github.com/SICKAG/sick_safevisionary_base/actions/workflows/industrial_ci_rolling_action.yml/badge.svg)
 
-# Sick Safevisionary Base
+# SICK safeVisionary Base
 This is the C++ driver library for SICK safeVisionary 3D cameras.
 It implements the core functionality of the sensor communication for usage in different frameworks.
 
 ## Sensor configuration
 Each camera needs an initial configuration once to get started. Here's a [brief explanation](./resources/doc/safety_designer.md) how to do that.
 
-## ROS1/2 usage
+## Firmware compatibility and upcoming major release
+This driver supports safeVisionary2 devices with firmware versions up to and including v1.06.
+Support for newer firmware is planned for the next major release (v2.0.0) of this driver.
+Version 2.0.0 will target ROS 2 Lyrical and newer distributions.
+
+## ROS 1/2 usage
 There are two lean drivers that cover all supported ROS versions.
 You'll find them here:
 - [sick_safevisionary_ros1](https://github.com/SICKAG/sick_safevisionary_ros1)

@@ -1,13 +1,20 @@
 <?xml version="1.0"?>
-<package format="2">
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd"
+            schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
   <name>sick_safevisionary_base</name>
-  <version>1.0.1</version>
-  <description>The package provides the basic hardware interface to the SICK Safevisionary sensor</description>
+  <version>1.0.2</version>
+  <description>The package provides the basic hardware interface to the SICK safeVisionary sensor</description>
 
-  <maintainer email="grosse@fzi.de">Marvin Grosse Besselmann</maintainer>
-  <maintainer email="scherzin@fzi.de">Stefan Scherzinger</maintainer>
+  <maintainer email="eichmann@fzi.de">Christian Eichmann</maintainer>
+  <maintainer email="trapp@fzi.de">Thomas Trapp</maintainer>
+  <maintainer email="jochen.lienhart@sick.de">Jochen Lienhart</maintainer>
 
-  <license>Apache-2.0</license>
+  <license file="LICENSE">Apache-2.0</license>
+  <license file="third-party-licenses/license-texts/zlib.LICENSE">Zlib</license>
+  <license file="third-party-licenses/license-texts/libtomcrypt.LICENSE">Unlicense</license>
+
+  <author email="grosse@fzi.de">Marvin Grosse Besselmann</author>
 
   <buildtool_depend>cmake</buildtool_depend>
 
